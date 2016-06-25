@@ -10,7 +10,7 @@
     + 黄色游戏区背景
     + 浅蓝色背景
 
-![UI outline](ui-outline.png)
+![UI outline](ui-spec.png)
 
 # 接口
 ## 初始化
